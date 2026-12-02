@@ -1,3 +1,4 @@
 .pio
 .vscode
 secrets.h
+.DS_Store

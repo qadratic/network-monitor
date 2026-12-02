@@ -86,7 +86,10 @@ void setup()
 }
 
 bool reRender = true;
+
+// offset for scrolling through MACs
 int offset=0;
+
 void loop(){
   // return;
   if (reRender)
